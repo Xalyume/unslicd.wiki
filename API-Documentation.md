@@ -1,3 +1,5 @@
+
+***
 This web app uses these following API routes in the Express backend and combines with React in the frontend to provide a single page app experience for the user.
 
 # Sign Up
@@ -29,3 +31,5 @@ Users, once logged-in can create and delete check-ins with the slice they had at
 * GET /api/checkins - Gets all of the logged in user's check-ins
 * POST /api/checkins - Allows user to create a new check with a specified ``
 
+
+***
